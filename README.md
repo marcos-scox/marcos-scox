@@ -102,6 +102,7 @@ Construo sistemas completos — do frontend ao backend — com forte atuação e
 | ⏱️ **Sistema de Ponto** | Controle de entrada/saída com painel admin e kiosk | Lovable • Supabase |
 | 🤖 **Assistente IA** | Chat com IA integrado via automação, respondendo com contexto de negócio | n8n • LLM • Webhook |
 | 📈 **Dashboard de Faturamento** | Painel multi-camadas com gráficos, cache e auto-refresh | HTML • Chart.js • n8n |
+| 📱 **[Sistema de Organização Pessoal](https://github.com/marcos-scox/controle-produtividade-app)** | App de produtividade (Android e Web) com GTD, Hábitos e Metas | HTML • JS • Capacitor |
 
 </div>
 
