@@ -114,9 +114,7 @@ Construo sistemas completos — do frontend ao backend — com forte atuação e
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcos.scox@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/
-marcos-pereiradev
-Nome fantasia da URL
-)
+marcos-pereiradev)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5598984808565)
 
 </div>
