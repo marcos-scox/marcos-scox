@@ -18,7 +18,7 @@
 ```yaml
 dev: Marcos Pereira
 papel: Full Stack Developer
-formação: Cursando Engenharia de Sistemas
+formação: Cursando engenharia de software
 foco: Automação inteligente, dashboards e sistemas sob medida
 certificações: IA Aplicada
 diferencial: "Transformo processos manuais em fluxos automatizados de ponta a ponta"
